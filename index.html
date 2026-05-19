@@ -1,0 +1,164 @@
+<!-- Date and time: 2026-05-19 23:51 IST - Start website markup update -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Daily Signal | Latest AI News & Trends</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="AI Daily Signal home">
+          <span class="brand-mark">AI</span>
+          <span>
+            <strong>AI Daily Signal</strong>
+            <small>Daily trends and intelligence</small>
+          </span>
+        </a>
+
+        <div class="nav-actions">
+          <a href="#latest" class="nav-link">Latest</a>
+          <a href="#trends" class="nav-link">Trends</a>
+          <a href="#sources" class="nav-link">Sources</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Updated daily from global AI coverage</p>
+          <h1 id="hero-title">AI Daily Signal</h1>
+          <p class="hero-copy">
+            Track the newest AI launches, research breakthroughs, regulation,
+            funding, tools, and market moves from one focused dashboard.
+          </p>
+
+          <form class="search-panel" id="news-form">
+            <label class="search-label" for="topic-input">News topic</label>
+            <div class="search-row">
+              <input
+                id="topic-input"
+                name="topic"
+                type="search"
+                value="artificial intelligence"
+                autocomplete="off"
+                placeholder="Search AI, robotics, OpenAI, chips..."
+              />
+              <button type="submit">Refresh</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="dashboard-band" id="latest">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Today's brief</p>
+              <h2>Latest AI News</h2>
+            </div>
+            <p id="updated-at" class="timestamp">Preparing daily briefing...</p>
+          </div>
+
+          <div class="insight-grid">
+            <article class="brief-panel">
+              <span class="panel-kicker">Daily snapshot</span>
+              <h3 id="lead-title">Loading AI news...</h3>
+              <p id="lead-summary">
+                Pulling a fresh list of stories and trends for your daily AI
+                briefing.
+              </p>
+            </article>
+
+            <article class="metric-panel">
+              <span class="panel-kicker">Stories scanned</span>
+              <strong id="story-count">0</strong>
+              <small>Live articles in this briefing</small>
+            </article>
+
+            <article class="metric-panel accent-panel">
+              <span class="panel-kicker">Main trend</span>
+              <strong id="top-topic">AI</strong>
+              <small>Based on the current feed</small>
+            </article>
+          </div>
+
+          <div class="filters" aria-label="News categories">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="business" type="button">Business</button>
+            <button class="filter-btn" data-filter="research" type="button">Research</button>
+            <button class="filter-btn" data-filter="policy" type="button">Policy</button>
+            <button class="filter-btn" data-filter="tools" type="button">Tools</button>
+            <button class="filter-btn" data-filter="chips" type="button">Chips</button>
+          </div>
+
+          <div class="status-line" id="status-line" role="status">
+            Loading latest stories...
+          </div>
+
+          <div class="news-grid" id="news-grid"></div>
+        </div>
+      </section>
+
+      <section class="trends-band" id="trends">
+        <div class="section-shell trends-layout">
+          <div>
+            <p class="eyebrow">Trend watch</p>
+            <h2>What to monitor today</h2>
+            <p class="section-copy">
+              The dashboard groups stories by signals that usually matter in AI:
+              product launches, model research, policy changes, infrastructure,
+              enterprise adoption, and funding activity.
+            </p>
+          </div>
+
+          <div class="trend-list">
+            <div class="trend-item">
+              <span>01</span>
+              <p>New model releases, benchmarks, and multimodal capabilities.</p>
+            </div>
+            <div class="trend-item">
+              <span>02</span>
+              <p>AI regulation, copyright cases, safety rules, and elections.</p>
+            </div>
+            <div class="trend-item">
+              <span>03</span>
+              <p>GPU supply, chips, data centers, cloud deals, and funding.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sources-band" id="sources">
+        <div class="section-shell sources-layout">
+          <div>
+            <p class="eyebrow">Source model</p>
+            <h2>Live first, graceful fallback</h2>
+          </div>
+          <p>
+            The website requests current AI coverage from the GDELT news index
+            and uses editorial fallback cards if the browser cannot reach the
+            live service. Open any card to read the full story at its publisher.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>AI Daily Signal keeps your daily AI reading focused, visual, and fast.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+<!-- Date and time: 2026-05-19 23:51 IST - End website markup update -->
